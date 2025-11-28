@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cindy Chou Photography</title>
+    <meta name="description" content="Professional Photographer Portfolio - Silhouette, Light, and Shadow.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">CINDY CHOU</a>
+            <ul class="nav-links">
+                <li><a href="#home">首頁</a></li>
+                <li><a href="#portfolio">作品集</a></li>
+                <li><a href="#about">關於我</a></li>
+                <li><a href="#contact">聯絡</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-slider">
+            <div class="slide active" style="background-image: url('images/hero_main.jpg');">
+                <div class="hero-content">
+                    <h1>剪影．光影．層次</h1>
+                    <p>在光與影的交界，探索視覺的無限可能</p>
+                    <a href="#portfolio" class="btn btn-primary">查看作品</a>
+                </div>
+            </div>
+            <div class="slide" style="background-image: url('images/portfolio_slowshutter_1.jpg');">
+                <div class="hero-content">
+                    <h1>時間的軌跡</h1>
+                    <p>慢門下的城市流動與靜止</p>
+                    <a href="#portfolio" class="btn btn-primary">查看作品</a>
+                </div>
+            </div>
+            <div class="slide" style="background-image: url('images/portfolio_rain_1.jpg');">
+                <div class="hero-content">
+                    <h1>雨中的詩意</h1>
+                    <p>模糊視線中的清晰情感</p>
+                    <a href="#portfolio" class="btn btn-primary">查看作品</a>
+                </div>
+            </div>
+        </div>
+        <div class="slider-controls">
+            <button id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+            <button id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section">
+        <div class="container">
+            <h2 class="section-title">精選作品</h2>
+            <div class="masonry-grid">
+                <!-- Layering Series -->
+                <div class="grid-item">
+                    <img src="images/portfolio_layering_1.jpg" alt="Layering Art 1">
+                    <div class="overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="grid-item">
+                    <img src="images/portfolio_layering_2.jpg" alt="Layering Art 2">
+                    <div class="overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+
+                <!-- Slow Shutter Series -->
+                <div class="grid-item">
+                    <img src="images/portfolio_slowshutter_1.jpg" alt="Slow Shutter 1">
+                    <div class="overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="grid-item">
+                    <img src="images/portfolio_slowshutter_2.jpg" alt="Slow Shutter 2">
+                    <div class="overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+
+                <!-- Rain Series -->
+                <div class="grid-item">
+                    <img src="images/portfolio_rain_1.jpg" alt="Rainy Day 1">
+                    <div class="overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="grid-item">
+                    <img src="images/portfolio_rain_2.jpg" alt="Rainy Day 2">
+                    <div class="overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+
+                <!-- Bicycle/Silhouette Series -->
+                <div class="grid-item">
+                    <img src="images/portfolio_bicycle_1.jpg" alt="Bicycle Silhouette 1">
+                    <div class="overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="grid-item">
+                    <img src="images/portfolio_bicycle_2.jpg" alt="Bicycle Silhouette 2">
+                    <div class="overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+
+                <!-- More Mix -->
+                <div class="grid-item">
+                    <img src="images/portfolio_layering_3.jpg" alt="Layering Art 3">
+                    <div class="overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="grid-item">
+                    <img src="images/portfolio_slowshutter_3.jpg" alt="Slow Shutter 3">
+                    <div class="overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="grid-item">
+                    <img src="images/portfolio_rain_3.jpg" alt="Rainy Day 3">
+                    <div class="overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="grid-item">
+                    <img src="images/portfolio_bicycle_3.jpg" alt="Bicycle Silhouette 3">
+                    <div class="overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="grid-item">
+                    <img src="images/portfolio_slowshutter_4.jpg" alt="Slow Shutter 4">
+                    <div class="overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="grid-item">
+                    <img src="images/portfolio_layering_4.jpg" alt="Layering Art 4">
+                    <div class="overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section bg-darker">
+        <div class="container about-container">
+            <div class="about-img">
+                <img src="images/profile_cindy.jpg" alt="Cindy Chou">
+            </div>
+            <div class="about-text">
+                <h2 class="section-title text-left">關於我</h2>
+                <p>光，灑落。人，行過。<br>一個瞬間，在靜與動之間留下呼吸。</p>
+                <p class="en-text">Light falls. A figure passes.<br>A moment breathes between stillness and motion.</p>
+
+                <div class="social-links">
+                    <a href="https://www.instagram.com/cindychouphoto?igsh=MXAxY2tiNzV2a3Bjdg%3D%3D" target="_blank"><i
+                            class="fab fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/cindy.chou.986" target="_blank"><i
+                            class="fab fa-facebook"></i></a>
+                </div>
+
+                <div class="experience-section">
+                    <h3>獲獎與展覽 Awards & Exhibitions</h3>
+                    <div class="exp-year">
+                        <h4>2025</h4>
+                        <ul>
+                            <li>GR Taiwan 白金賞</li>
+                            <li>GR Muse 攝影分享會 講者</li>
+                            <li>PX3 Honorable Mention</li>
+                        </ul>
+                    </div>
+                    <div class="exp-year">
+                        <h4>2024</h4>
+                        <ul>
+                            <li>PX3 Honorable Mention</li>
+                            <li>TIFA Honorable Mention</li>
+                            <li>Annual Photo Awards Honorable Mention</li>
+                            <li>GR Taiwan 入圍</li>
+                            <li>GR 女子攝影分享會 講者</li>
+                        </ul>
+                    </div>
+                    <div class="exp-year">
+                        <h4>2023</h4>
+                        <ul>
+                            <li>IPA Honorable Mention</li>
+                            <li>PX3 Honorable Mention</li>
+                            <li>Annual Photo Awards Honorable Mention</li>
+                            <li>Monochrome Awards Honorable Mention</li>
+                            <li>Mobile Photo Awards Honorable Mention</li>
+                            <li>GR Taiwan 入圍</li>
+                        </ul>
+                    </div>
+                    <div class="exp-year">
+                        <h4>2022</h4>
+                        <ul>
+                            <li>MIFA Honorable Mention</li>
+                            <li>Lucie Foundation Open Call Finalist</li>
+                            <li>ND Awards Honorable Mention</li>
+                        </ul>
+                    </div>
+                    <div class="exp-year">
+                        <h4>2021</h4>
+                        <ul>
+                            <li>Monochrome Awards Honorable Mention</li>
+                            <li>TIFA Official Selection</li>
+                        </ul>
+                    </div>
+                    <div class="exp-year">
+                        <h4>2020</h4>
+                        <ul>
+                            <li>BIFA Honorable Mention</li>
+                        </ul>
+                    </div>
+
+                    <h3>展覽與策展 Exhibitions & Curation</h3>
+                    <ul>
+                        <li>《第一屆視點 SVi 美學街拍展》｜參展攝影師</li>
+                        <li>《城市畫布・巷弄絮語》聯展｜視點 SVi × MyStreet.bnw 聯合展覽｜司儀兼參展攝影師</li>
+                        <li>Street Vision Infinity (SVi) 成員兼策展人之一</li>
+                    </ul>
+
+                    <h3>品牌合作 Collaborations</h3>
+                    <ul>
+                        <li>RICOH GR IV 官方合作攝影專案與影像評測</li>
+                        <li>SONY RX1R III 教學影片及合作拍攝企劃</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container contact-container">
+            <h2 class="section-title">聯絡我</h2>
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="您的姓名" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="您的 Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" rows="5" placeholder="訊息內容" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">發送訊息</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Cindy Chou Photography. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+        <div class="lightbox-caption"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
